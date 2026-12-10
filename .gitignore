@@ -1,0 +1,18 @@
+﻿# Local database configuration
+/config/db.php
+
+# Temporary database diagnostic
+/test_db.php
+
+# Environment and secret files
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
